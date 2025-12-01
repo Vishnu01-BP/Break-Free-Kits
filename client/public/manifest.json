@@ -1,0 +1,22 @@
+{
+  "name": "Anxious Attachment Healing Kit",
+  "short_name": "BreakFreeKits",
+  "description": "Transform your relationships with our evidence-based healing kit",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#ef4444",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/favicon.ico",
+      "sizes": "32x32",
+      "type": "image/x-icon"
+    }
+  ]
+}
